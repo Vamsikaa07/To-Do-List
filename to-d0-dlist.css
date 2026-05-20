@@ -1,0 +1,42 @@
+body{
+  font-family: Arial;
+}
+
+p{
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.js-input-name,
+.js-input-date{
+  font-size: 15px;
+  padding:8px;
+}
+.add-button{
+  font-size: 15px;
+  padding:8px 12px;
+  background-color: green;
+  color: white;
+  border:none;
+  cursor: pointer;
+}
+.delete-button{
+  font-size: 15px;
+  padding:8px 12px;
+  background-color: rgb(152, 19, 19);
+  color: white;
+  border:none;
+  cursor: pointer;
+}
+.grids{
+  display: grid;
+  grid-template-columns:200px 150px 100px;
+  column-gap: 10px;
+  row-gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+
+}
+.js-todo-input{
+  margin-top: 20px;
+}
